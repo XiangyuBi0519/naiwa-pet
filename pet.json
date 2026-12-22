@@ -5,8 +5,8 @@
   "description": "绿眼圈、平嘴、大肚子，双手扶肚的呆萌奶蛙。",
   "asset": {
     "path": "assets/spritesheet.png",
-    "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
-    "bytes": 1874357,
+    "sha256": "b92a8a66b79e1b0bcc1088ef30a200949f748d481cdf34a9c734e0fc004521db",
+    "bytes": 1897239,
     "format": "PNG",
     "mode": "RGBA"
   },
@@ -91,7 +91,9 @@
         140,
         140,
         280
-      ]
+      ],
+      "display_action": "belly-laughter",
+      "semantic_override": "User explicitly replaces the jumping action with belly laughter; feet stay grounded."
     },
     {
       "name": "failed",
@@ -189,12 +191,22 @@
     "look_loop": "previews/look-loop.gif",
     "contact_sheet": "previews/contact-sheet.png",
     "directions": "previews/look-directions.png",
-    "idle_jump_idle": "previews/idle-jump-idle.gif"
+    "idle_jump_idle": "previews/idle-jump-idle.gif",
+    "laughter": "previews/laughter.gif",
+    "idle_laugh_idle": "previews/idle-laugh-idle.gif"
   },
   "validation": {
     "structure": "reports/atlas-validation.json",
     "quality": "reports/pet-quality.json",
     "independent_directions": "reports/independent-direction-check.json"
   },
-  "reuse": "Import the exact asset bytes. Regeneration is optional editing and cannot guarantee identical artwork."
+  "reuse": "Import the exact asset bytes. Regeneration is optional editing and cannot guarantee identical artwork.",
+  "version": "1.1.0",
+  "variants": {
+    "classic": {
+      "asset": "variants/classic/spritesheet.png",
+      "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
+      "row4_action": "jumping"
+    }
+  }
 }

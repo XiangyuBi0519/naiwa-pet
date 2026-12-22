@@ -13,3 +13,5 @@ This repository distributes an already finished Naiwa pet. For requests to use o
 - For requested edits, preserve the provided reference identity and validate the changed atlas again. The original PNG checksum must remain unchanged unless the user is intentionally creating a revision.
 
 The original pet includes 73 required animation/look frames plus a neutral compatibility frame at row 0, column 6. The 14 other unused cells must stay fully transparent. Per-cell layouts and durations are in `pet.json`.
+
+Version 1.1.0 intentionally maps the native `jumping` slot (row 4, five frames) to belly laughter at the user's request. Keep that mapping when importing the default atlas; do not add airborne motion as a repair. `variants/classic/spritesheet.png` preserves the previous jumping version. The other ten rows are pixel-identical between these versions, as recorded in `reports/laughter-update-preservation.json`.

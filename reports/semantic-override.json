@@ -1,0 +1,10 @@
+{
+  "requested_by_user": true,
+  "native_slot": "jumping",
+  "row": 4,
+  "frames": 5,
+  "display_action": "belly-laughter",
+  "feet_planted": true,
+  "minimum_jump_lift_for_quality_gate": 0,
+  "reason": "User explicitly requested replacing jumping with laughter; airborne motion is no longer an intended semantic."
+}

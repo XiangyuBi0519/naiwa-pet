@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "updated_row": 4,
+  "display_action": "belly-laughter",
+  "unchanged_rows": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "unchanged_verification": "Exact RGBA pixel equality with fetched current pet for every other row.",
+  "sha256": "b92a8a66b79e1b0bcc1088ef30a200949f748d481cdf34a9c734e0fc004521db",
+  "assembly": "Bundled compose_atlas CLI and assemble_extended_atlas functions; existing look cells reused without renormalization."
+}

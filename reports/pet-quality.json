@@ -1,18 +1,18 @@
 {
   "ok": true,
   "atlas": "assets/spritesheet.png",
-  "encoded_bytes": 1874357,
-  "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
+  "encoded_bytes": 1897239,
+  "sha256": "b92a8a66b79e1b0bcc1088ef30a200949f748d481cdf34a9c734e0fc004521db",
   "jump": {
     "idle_baseline": 202,
     "jump_baselines": [
       202,
       202,
-      179,
-      193,
+      202,
+      202,
       202
     ],
-    "airborne_lift_pixels": 23,
+    "airborne_lift_pixels": 0,
     "landing_delta_pixels": 0
   },
   "look_registration": {

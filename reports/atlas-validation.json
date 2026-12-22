@@ -1,8 +1,8 @@
 {
   "ok": true,
   "file": "assets/spritesheet.png",
-  "encoded_bytes": 1874357,
-  "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
+  "encoded_bytes": 1897239,
+  "sha256": "b92a8a66b79e1b0bcc1088ef30a200949f748d481cdf34a9c734e0fc004521db",
   "format": "PNG",
   "mode": "RGBA",
   "columns": 8,
@@ -243,35 +243,35 @@
       "row": 4,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 10944
+      "nontransparent_pixels": 13571
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 10795
+      "nontransparent_pixels": 13589
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 10519
+      "nontransparent_pixels": 12912
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 10609
+      "nontransparent_pixels": 13211
     },
     {
       "state": "jumping",
       "row": 4,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 11034
+      "nontransparent_pixels": 13618
     },
     {
       "state": "jumping",

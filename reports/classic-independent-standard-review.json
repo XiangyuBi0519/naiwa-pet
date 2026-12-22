@@ -1,0 +1,69 @@
+{
+  "reviewer": "independent-standard-visual-worker",
+  "artifacts": [
+    "qa/contact-sheet.png",
+    "frames/running-right/01.png",
+    "frames/running-right/04.png",
+    "frames/running-right/06.png",
+    "frames/waiting/00.png",
+    "frames/waiting/02.png",
+    "frames/waiting/04.png",
+    "frames/jumping/00.png",
+    "frames/jumping/02.png",
+    "frames/jumping/04.png",
+    "frames/idle/03.png"
+  ],
+  "review_method": "Contact sheet plus selected extracted frames viewed at native 192x208 size. Static sequence review; not a playback timing certification.",
+  "identity": {
+    "verdict": "pass",
+    "evidence": "Small head merging into sloping neck, green eye ring, thin closed mouth, large cream belly patch, olive hands/toes remain consistent."
+  },
+  "scale_and_baseline": {
+    "verdict": "pass",
+    "evidence": "Standing standard rows remain comparable in size and planted baseline. Failure and review bend at the neck; jumping intentionally rises."
+  },
+  "states": {
+    "idle": {
+      "verdict": "pass",
+      "evidence": "Frame 03 closes eyelid; earlier/later frames open; feet planted."
+    },
+    "running-right": {
+      "verdict": "pass",
+      "evidence": "Faces screen-right throughout. Foot placement visibly changes from support to bent rear leg, long forward extension, then alternate bent/support poses. No trails."
+    },
+    "running-left": {
+      "verdict": "pass",
+      "evidence": "Mirrors right-facing gait in matching temporal order; body faces screen-left."
+    },
+    "waving": {
+      "verdict": "pass",
+      "evidence": "Attached hand moves off belly, lifts palm, then lowers."
+    },
+    "jumping": {
+      "verdict": "pass",
+      "evidence": "Frame 00 crouches; frame 02 both feet are visibly above resting baseline; frame 04 lands with feet back at ground. No shadow or detached impact."
+    },
+    "failed": {
+      "verdict": "pass",
+      "evidence": "Closed/sad eyes with head and shoulders drooping, then recovery."
+    },
+    "waiting": {
+      "verdict": "warning",
+      "evidence": "Head tips up expectantly in middle frames, distinguishable from idle blink but intentionally very subtle at native size."
+    },
+    "running": {
+      "verdict": "pass",
+      "evidence": "Hand lifts toward chin in thinking gesture while legs stay planted."
+    },
+    "review": {
+      "verdict": "pass",
+      "evidence": "Head leans forward and down then side tilts, hands stay on belly."
+    }
+  },
+  "clipping_or_detached_effects": {
+    "verdict": "pass",
+    "evidence": "Whole bodies and feet visible in occupied cells; no visible loose objects, shadows, text, or clipping on checkerboard contact sheet."
+  },
+  "blocking_issues": [],
+  "verdict": "pass-with-warning"
+}

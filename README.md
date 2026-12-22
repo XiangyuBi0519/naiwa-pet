@@ -6,6 +6,12 @@
 
 **想要同一只，就直接导入成品。** 本仓库提供已经完成并验证的透明动画图集，不需要重新调用图像模型。复用 `assets/spritesheet.png` 会得到相同的造型和动作帧；重新生成图片不能保证完全一致。
 
+当前 **1.1.0 大笑版**把原来的 `jumping`（跳跃）槽替换为捧腹大笑，其他动作与十六个视线方向保持不变。应用触发跳跃槽时会播放大笑。
+
+![捧腹大笑](previews/laughter.gif)
+
+想保留真正跳跃动作，可以改用 [`variants/classic/spritesheet.png`](variants/classic/spritesheet.png) 的经典版。
+
 ## 直接把这段话发给 AI
 
 把下面这段话复制给能读取 GitHub 仓库的 AI：
@@ -44,6 +50,7 @@ AI 需要能读取仓库中的二进制 PNG，并且有目标应用的宠物导�
 | `assets/canonical.png` | 动画使用的已确认主造型 |
 | `previews/` | 九种状态、转头、跳跃、GIF、MP4 和静态总览 |
 | `sources/strips/` | 九种动作条、四个主要方向和两个八方向条 |
+| `variants/classic/spritesheet.png` | 保留真实跳跃动作的初始版本 |
 | `reports/` | 结构、动作质量、方向及独立复查报告 |
 | `tools/verify_pet.py` | 验证文件校验值、布局与透明度 |
 | `tools/extract_frames.py` | 从成品无损拆出原始帧 |

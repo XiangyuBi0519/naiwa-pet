@@ -1,16 +1,18 @@
 {
-  "reviewed_contact_sheet": "qa/contact-sheet.png",
+  "reviewed_contact_sheet": "previews/contact-sheet.png",
   "identity": "Consistent small head, green eye ring, straight mouth, cream belly and olive fingers/toes.",
   "states": {
     "idle": "Visible quiet breathing and blink, planted feet.",
     "running-right": "Right-facing alternating bent and extended legs.",
     "running-left": "Framewise mirror preserves chronological gait and identity.",
     "waving": "Attached left-side hand raises and lowers.",
-    "jumping": "Anticipation crouch, airborne peak with feet lifted, settles.",
+    "jumping": "User-remapped belly laughter: both hands clutch belly, eyes close, mouth opens, torso folds and rises; feet stay planted at y=202 in all five frames.",
     "failed": "Head and shoulders slump, eyes close, then recover.",
     "waiting": "Expectant raised head, eyes look up, planted feet.",
     "running": "Hand lifts to chin for focused thought, no travel.",
     "review": "Head leans and looks down to inspect, then returns."
   },
-  "verdict": "pass"
+  "verdict": "pass",
+  "version": "1.1.0",
+  "semantic_override_report": "reports/semantic-override.json"
 }
