@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "alpha_hole_warnings": "All reported y=199 spans are natural space between separated feet, not holes in the body. No seams or broken silhouette visible in final normal-size direction sheet.",
+  "boundary_warnings": "157.5->180 changes from bowed right to centered down; 337.5->000 changes from lifted left to centered up. Natural family transitions, no reversal or conspicuous scale pop.",
+  "intermediate_warnings": "Near-vertical horizontal cues subtle; direction family and ordered sweep preserved."
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "name": "奶蛙",
+  "name_en": "Naiwa",
+  "description": "绿眼圈、平嘴、大肚子，双手扶肚的呆萌奶蛙。",
+  "asset": {
+    "path": "assets/spritesheet.png",
+    "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
+    "bytes": 1874357,
+    "format": "PNG",
+    "mode": "RGBA"
+  },
+  "sprite_version": 2,
+  "atlas": {
+    "width": 1536,
+    "height": 2288,
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208,
+    "required_frames": 73,
+    "neutral_frame": {
+      "row": 0,
+      "column": 6
+    },
+    "nonempty_cells": 74,
+    "transparent_unused_cells": 14
+  },
+  "states": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 6,
+      "durations_ms": [
+        280,
+        110,
+        110,
+        140,
+        140,
+        320
+      ]
+    },
+    {
+      "name": "running-right",
+      "row": 1,
+      "frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "name": "running-left",
+      "row": 2,
+      "frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "name": "waving",
+      "row": 3,
+      "frames": 4,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    {
+      "name": "jumping",
+      "row": 4,
+      "frames": 5,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    {
+      "name": "failed",
+      "row": 5,
+      "frames": 8,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ]
+    },
+    {
+      "name": "waiting",
+      "row": 6,
+      "frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ]
+    },
+    {
+      "name": "running",
+      "row": 7,
+      "frames": 6,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "name": "review",
+      "row": 8,
+      "frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ]
+    },
+    {
+      "name": "look-row-9",
+      "row": 9,
+      "frames": 8,
+      "directions": [
+        "000",
+        "022.5",
+        "045",
+        "067.5",
+        "090",
+        "112.5",
+        "135",
+        "157.5"
+      ]
+    },
+    {
+      "name": "look-row-10",
+      "row": 10,
+      "frames": 8,
+      "directions": [
+        "180",
+        "202.5",
+        "225",
+        "247.5",
+        "270",
+        "292.5",
+        "315",
+        "337.5"
+      ]
+    }
+  ],
+  "look_coordinates": "clockwise in screen coordinates: 000 up, 090 right, 180 down, 270 left",
+  "references": {
+    "user_reference": "assets/reference.png",
+    "canonical": "assets/canonical.png"
+  },
+  "previews": {
+    "all_states_gif": "previews/all-states.gif",
+    "all_states_video": "previews/all-states.mp4",
+    "look_loop": "previews/look-loop.gif",
+    "contact_sheet": "previews/contact-sheet.png",
+    "directions": "previews/look-directions.png",
+    "idle_jump_idle": "previews/idle-jump-idle.gif"
+  },
+  "validation": {
+    "structure": "reports/atlas-validation.json",
+    "quality": "reports/pet-quality.json",
+    "independent_directions": "reports/independent-direction-check.json"
+  },
+  "reuse": "Import the exact asset bytes. Regeneration is optional editing and cannot guarantee identical artwork."
+}

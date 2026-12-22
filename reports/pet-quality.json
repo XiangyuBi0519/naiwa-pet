@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "atlas": "assets/spritesheet.png",
+  "encoded_bytes": 1874357,
+  "sha256": "22cc1d0ce8d2e6a097484d7ca595cb483478b341e47fae87257a81746966aded",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      202,
+      179,
+      193,
+      202
+    ],
+    "airborne_lift_pixels": 23,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 96.0,
+    "look_centers_x": [
+      97.5,
+      97.5,
+      98.5,
+      97.5,
+      97.5,
+      97.5,
+      96.5,
+      97.5,
+      97.5,
+      97.5,
+      98.5,
+      98.0,
+      97.5,
+      97.5,
+      97.0,
+      97.0
+    ],
+    "look_widths": [
+      97,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      99,
+      99,
+      99,
+      98,
+      97,
+      97,
+      98,
+      98
+    ],
+    "maximum_center_drift_pixels": 2.5,
+    "maximum_width_ratio": 1.0421052631578946
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 022.5 accepted with a reviewed warning",
+    "look direction 157.5 accepted with a reviewed warning",
+    "look direction 202.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "180 has transparent interior hole rows (y=199)",
+    "202.5 has transparent interior hole rows (y=199)",
+    "225 has transparent interior hole rows (y=199)",
+    "247.5 has transparent interior hole rows (y=199)",
+    "292.5 has transparent interior hole rows (y=199)",
+    "315 has transparent interior hole rows (y=199)",
+    "337.5 has transparent interior hole rows (y=199)",
+    "157.5->180 diff is a local outlier (2000 pixels vs neighbor average 994)",
+    "337.5->000 diff is a local outlier (1767 pixels vs neighbor average 758)"
+  ]
+}
